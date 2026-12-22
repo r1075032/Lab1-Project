@@ -1,243 +1,203 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lab1-Website</title>
-    <link rel="stylesheet" href="CSS/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fumble, stumble less and learn more</title>
+  <meta name="description" content="Fumble is a student club where members share notes, tutoring and study tasks in a simple trading system.">
+  <meta name="theme-color" content="#0c3c3b">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
-    <nav class="nav">
-        <div class="nav-container">
-            <div class="logo">
-                <img src="images/Logo Fumble.svg" alt="logo fumble">
-            </div>
-            <div class="nav-links">
-                <a href="#about">About us</a>
-                <a href="#how-it-works">How it works</a>
-                <a href="#membership">Membership</a>
-                <a href="#merch">Merch</a>
-                <a href="#contact">Contact</a>
-                <button class="btn btn-primary">Download the app →</button>
-            </div>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="#main"><img src="images/logo.svg" alt="Fumble" width="132" height="36"></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" data-menu><span data-i18n="menu">Menu</span></button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <ul>
+        <li><a href="#about" data-i18n="nav1">About us</a></li>
+        <li><a href="#how-it-works" data-i18n="nav2">How it works</a></li>
+        <li><a href="#membership" data-i18n="nav3">Membership</a></li>
+        <li><a href="#merch" data-i18n="nav4">Merch</a></li>
+        <li><a href="#faq" data-i18n="nav5">Questions</a></li>
+        </ul>
+        <a class="btn" href="https://r1075032.github.io/Lab1-App/" data-i18n="app">Open the app</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="dark hero">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1 data-i18n="h1">Stumble less, learn more</h1>
+          <p data-i18n="intro">Fumble is a student club where members support each other in learning. We share notes or trade study tasks in a simple system. Our mission is to make studying easier and effective while keeping academic integrity.</p>
+          <div class="actions">
+            <a class="btn" href="https://r1075032.github.io/Lab1-App/" data-i18n="app">Open the app</a>
+            <a class="btn btn-line" href="#how-it-works" data-i18n="see">See how a trade works</a>
+          </div>
         </div>
-    </nav>
-
-    <header class="header">
-        <div class="header-container">
-            <div class="header-content">
-                <p class="subtitle">Your space to learn together</p>
-                <h1>Stumble less<br>learn more</h1>
-                <p class="description">Fumble is a student club where members support each other in learning. We share notes or trade study tasks in a simple system. Our mission is to make studying easier and effective while keeping academic integrity.</p>
-                <div class="app-badges">
-                    <img src="images/Download Apple.svg" alt="Download on App Store" class="app-badge">
-                    <img src="images/Download Google Play.svg" alt="Get it on Google Play" class="app-badge">
-                </div>
-            </div>
-            <div class="header-image">
-                <img src="images/Phone Mockup.png" alt="Fumble App" class="phone-mockup">
-            </div>
-        </div>
-    </header>
-
-    <section class="section section-light">
-        <div class="section-container">
-            <div class="content-left">
-                <p class="section-label">What We Do</p>
-                <h2>How Fumble helps students succeed</h2>
-                <p class="section-description">Fumble lets students exchange help with notes, tutoring, or study tasks. Members offer what they can, set conditions, and others accept trades that fit their needs. It's an easy way to learn together, share skills, and support each other throughout the semester.</p>
-                
-                <div class="stats">
-                    <div class="stat-item">
-                        <h3>88%</h3>
-                        <p>Satisfied users</p>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat-item">
-                        <h3>10x</h3>
-                        <p>Help arrives faster</p>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat-item">
-                        <h3>250+</h3>
-                        <p>Active students</p>
-                    </div>
-                </div>
-
-                <button class="btn btn-primary">Start trading now →</button>
-            </div>
-
-            <div class="content-right">
-                <div class="image-grid">
-                    <img src="images/Foto 1.jpg" alt="Students studying" class="grid-image grid-image-large">
-                    <div class="grid-column">
-                        <img src="images/Foto 2.jpg" alt="Students collaborating" class="grid-image">
-                        <img src="images/foto 3.jpg" alt="Students learning" class="grid-image">
-                    </div>
-                </div>
-            </div>
-        </div>
+        <img class="phone" src="images/phone-mockup.webp" alt="A hand holding a phone with the Fumble app" width="413" height="596">
+      </div>
     </section>
 
-    <section class="section section-dark">
-        <div class="section-container">
-            <div class="merch-header">
-                <div>
-                    <p class="section-label section-label-yellow">Show your support with style</p>
-                    <h2>Discover the Fumble merch collection</h2>
-                </div>
-                <p class="merch-description">Our Fumble merch lets you represent your club while staying stylish and comfortable. Every item is designed for students who love learning and collaboration.</p>
-            </div>
-            <div class="merch-carousel">
-                <div class="carousel-controls">
-                    <button class="carousel-btn carousel-btn-prev">← Prev</button>
-                    <button class="carousel-btn carousel-btn-next active">Next →</button>
-                </div>
-
-                <div class="merch-cards">
-                    <div class="merch-card">
-                        <div class="merch-image">
-                            <img src="images/Fumble Note.png" alt="Fumble Notebook">
-                        </div>
-                        <h3>Notebook</h3>
-                        <p>A clean space for notes, ideas, and your next study exchange.</p>
-                    </div>
-
-                    <div class="merch-card">
-                        <div class="merch-image">
-                            <img src="images/Fumble Pen.png" alt="Fumble Pen">
-                        </div>
-                        <h3>Pen</h3>
-                        <p>Smooth writing, minimal look, always by your side in class.</p>
-                    </div>
-
-                    <div class="merch-card">
-                        <div class="merch-image">
-                            <img src="images/squishy.png" alt="Fumble Squishy">
-                        </div>
-                        <h3>Squishy</h3>
-                        <p>Squeeze away stress and stay focused during long study sessions.</p>
-                    </div>
-                </div>
-            </div>
+    <section class="light" id="about">
+      <div class="wrap split">
+        <div>
+          <h2 data-i18n="about">How Fumble helps students succeed</h2>
+          <p data-i18n="aboutp">Fumble lets students exchange help with notes, tutoring, or study tasks. Members offer what they can, set conditions, and others accept trades that fit their needs. It's an easy way to learn together, share skills, and support each other throughout the semester.</p>
+          <dl class="stats">
+            <div><dt data-i18n="s1">Satisfied users</dt><dd>88%</dd></div>
+            <div><dt data-i18n="s2">Help arrives faster</dt><dd>10x</dd></div>
+            <div><dt data-i18n="s3">Active students</dt><dd>250+</dd></div>
+          </dl>
         </div>
+        <div class="photos">
+          <img src="images/students-group.webp" alt="" loading="lazy" width="547" height="820">
+          <img src="images/students-laptop.webp" alt="" loading="lazy" width="820" height="547">
+          <img src="images/students-tablet.webp" alt="" loading="lazy" width="820" height="547">
+        </div>
+      </div>
     </section>
 
-    <section class="section section-light">
-        <div class="section-container section-row">
-            <div class="content-left">
-                <p class="section-label">How it works</p>
-                <h2>Understanding the Fumble app</h2>
-                <p class="section-description">Post what you can offer or what you need, set your conditions, and complete trades with peers. Every successful trade earns reputation points, helping you build trust and stay active in the community.</p>
-                <button class="btn btn-primary">Download the app →</button>
-            </div>
-            <div class="content-right">
-                <img src="images/foto 5.jpg" alt="Fumble App Interface" class="rounded-image">
-            </div>
+    <section class="yellow" id="how-it-works">
+      <div class="wrap split">
+        <div>
+          <h2 data-i18n="how">Understanding the Fumble app</h2>
+          <p data-i18n="howp">Post what you can offer or what you need, set your conditions, and complete trades with peers. Every successful trade earns reputation points, helping you build trust and stay active in the community.</p>
+          <img class="round" src="images/app-interface.webp" alt="" loading="lazy" width="1100" height="733">
         </div>
+        <form class="trade" data-trade>
+          <h3 data-i18n="try">Try it: build your own trade</h3>
+          <fieldset>
+            <legend data-i18n="offer">I can help with</legend>
+            <div class="chips">
+              <label><input type="radio" name="offer" value="o1" checked><span data-i18n="o1">Lecture notes</span></label>
+              <label><input type="radio" name="offer" value="o2"><span data-i18n="o2">Statistics</span></label>
+              <label><input type="radio" name="offer" value="o3"><span data-i18n="o3">Proofreading</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend data-i18n="need">I need help with</legend>
+            <div class="chips">
+              <label><input type="radio" name="need" value="n1" checked><span data-i18n="n1">Web design</span></label>
+              <label><input type="radio" name="need" value="n2"><span data-i18n="n2">French</span></label>
+              <label><input type="radio" name="need" value="n3"><span data-i18n="n3">Exam planning</span></label>
+            </div>
+          </fieldset>
+          <div class="deal">
+            <p><span data-i18n="youoffer">You offer</span><strong data-out="offer"></strong></p>
+            <svg viewBox="0 0 48 32" aria-hidden="true"><path d="M4 10h38l-8-7M44 22H6l8 7"/></svg>
+            <p><span data-i18n="youget">You get</span><strong data-out="need"></strong></p>
+          </div>
+          <button class="btn btn-green" type="submit" data-i18n="accept">Accept trade</button>
+          <p class="result" role="status" data-result></p>
+          <p class="note" data-i18n="example">An example of the idea, no real students or points.</p>
+        </form>
+      </div>
     </section>
 
-    <section class="section section-dark">
-        <div class="section-container section-row">
-            <div class="content-left">
-                <img src="images/foto 4.jpg" alt="Join Fumble" class="rounded-image">
-            </div>
-            <div class="content-right">
-                <p class="section-label section-label-yellow">Become a member</p>
-                <h2>Start your journey<br>with Fumble</h2>
-                <p class="section-description">Becoming a Fumble member is simple and free. Just sign up with your school account, create your profile, and start sharing or requesting help.</p>
-                <button class="btn btn-primary">Sign up today →</button>
-            </div>
+    <section class="dark" id="merch">
+      <div class="wrap">
+        <div class="merch-head">
+          <h2 data-i18n="merch">Discover the Fumble merch collection</h2>
+          <p data-i18n="merchp">Our Fumble merch lets you represent your club while staying stylish and comfortable. Every item is designed for students who love learning and collaboration.</p>
         </div>
+        <ul class="merch" tabindex="0" aria-label="Merch" data-rail>
+        <li>
+          <span class="merch-image merch-notebook"><img src="images/merch-notebook.webp" alt="" loading="lazy" width="900" height="675"></span>
+          <h3 data-i18n="m1">Notebook</h3>
+          <p data-i18n="m1p">A clean space for notes, ideas, and your next study exchange.</p>
+        </li>
+        <li>
+          <span class="merch-image merch-pen"><img src="images/merch-pen.webp" alt="" loading="lazy" width="900" height="675"></span>
+          <h3 data-i18n="m2">Pen</h3>
+          <p data-i18n="m2p">Smooth writing, minimal look, always by your side in class.</p>
+        </li>
+        <li>
+          <span class="merch-image merch-squishy"><img src="images/merch-squishy.webp" alt="" loading="lazy" width="900" height="675"></span>
+          <h3 data-i18n="m3">Squishy</h3>
+          <p data-i18n="m3p">Squeeze away stress and stay focused during long study sessions.</p>
+        </li>
+        <li>
+          <span class="merch-image merch-shirt"><img src="images/merch-shirt.webp" alt="" loading="lazy" width="900" height="675"></span>
+          <h3 data-i18n="m4">T-shirt</h3>
+          <p data-i18n="m4p">100% cotton with the club logo on the front.</p>
+        </li>
+        </ul>
+        <div class="merch-nav">
+          <button type="button" data-step="-1" data-i18n-label="prev" aria-label="Previous items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" data-step="1" data-i18n-label="next" aria-label="Next items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          <a href="https://r1075032.github.io/Lab1-App/shop.html" data-i18n="shop">Go to the shop</a>
+        </div>
+      </div>
     </section>
 
-    <section class="section section-light">
-        <div class="section-container section-center">
-            <div class="faq-header">
-                <p class="section-label">FAQ</p>
-                <h2>Your questions answered</h2>
-                <p class="faq-intro">Have other questions that you don't see in our FAQ? You can find all the details on our contact page, where you can reach out to us directly.</p>
-            </div>
-
-            <div class="accordion">
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>What is Fumble and how does it work?</span>
-                        <span class="accordion-icon">+</span>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>What types of tasks or help can be exchanged on Fumble?</span>
-                        <span class="accordion-icon">+</span>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>How does Fumble ensure academic integrity?</span>
-                        <span class="accordion-icon">+</span>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>Do I need to pay to use the platform?</span>
-                        <span class="accordion-icon">+</span>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>Can I participate if I'm not a member of the school?</span>
-                        <span class="accordion-icon">+</span>
-                    </div>
-                </div>
-            </div>
+    <section class="light" id="membership">
+      <div class="wrap split photo-first">
+        <img class="round" src="images/join.webp" alt="" loading="lazy" width="1100" height="733">
+        <div>
+          <h2 data-i18n="join">Start your journey with Fumble</h2>
+          <p data-i18n="joinp">Becoming a Fumble member is simple and free. Just sign up with your school account, create your profile, and start sharing or requesting help.</p>
+          <div class="actions">
+            <a class="btn" href="https://r1075032.github.io/Lab1-App/events.html" data-i18n="events">Join a study event</a>
+          </div>
         </div>
+      </div>
     </section>
 
-    <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-brand">
-                <div class="logo">
-                    <img src="images/Logo Fumble.svg" alt="fumble logo">
-                </div>
-                <p>Stumble less, learn more.</p>
-                <div class="social-icons">
-                    <a href="#" class="social-icon"><img src="#" alt="instagram"></a>
-                    <a href="#" class="social-icon"><img src="#" alt="facebook"></a>
-                    <a href="#" class="social-icon"><img src="#" alt="twitter"></a>
-                </div>
-            </div>
-
-            <div class="footer-links">
-                <div class="footer-column">
-                    <h4>Explore</h4>
-                    <a href="#about">About us</a>
-                    <a href="#how-it-works">How it works</a>
-                    <a href="#membership">Membership</a>
-                    <a href="#merch">Merch</a>
-                    <a href="#contact">Contact</a>
-                </div>
-
-                <div class="footer-column">
-                    <h4>Other</h4>
-                    <a href="#">User terms & conditions</a>
-                    <a href="#">Privacy</a>
-                    <a href="#">Cookies</a>
-                </div>
-            </div>
+    <section class="light faq" id="faq">
+      <div class="wrap">
+        <h2 data-i18n="faq">Your questions answered</h2>
+        <div class="questions">
+        <details name="faq">
+          <summary><span data-i18n="q1">What is Fumble and how does it work?</span></summary>
+          <p data-i18n="a1">A student club with an app. You post what you can offer or what you need, set your conditions, and trade with other members.</p>
+        </details>
+        <details name="faq">
+          <summary><span data-i18n="q2">What types of tasks or help can be exchanged on Fumble?</span></summary>
+          <p data-i18n="a2">Notes, tutoring and study tasks. Members decide themselves what they offer and on which conditions.</p>
+        </details>
+        <details name="faq">
+          <summary><span data-i18n="q3">How does Fumble ensure academic integrity?</span></summary>
+          <p data-i18n="a3">Fumble is about learning from each other, not about handing in the work of someone else. Reputation points show who trades fairly.</p>
+        </details>
+        <details name="faq">
+          <summary><span data-i18n="q4">Do I need to pay to use the platform?</span></summary>
+          <p data-i18n="a4">No, becoming a member is free.</p>
+        </details>
+        <details name="faq">
+          <summary><span data-i18n="q5">Can I participate if I'm not a member of the school?</span></summary>
+          <p data-i18n="a5">Not at the moment. You need a school account to sign up.</p>
+        </details>
         </div>
+      </div>
+    </section>
+  </main>
 
-        <div class="footer-bottom">
-            <p>©2025 Fumble. All rights reserved.</p>
-            <p class="translate">English|Nederlands</p>
-        </div>
-    </footer>
+  <footer class="dark foot">
+    <div class="wrap">
+      <div>
+        <img src="images/logo.svg" alt="Fumble" width="132" height="36">
+        <p data-i18n="foot">Student project by Pixel &amp; Code, group 4 (Lab 1). Fumble is a fictional club.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+        <li><a href="#about" data-i18n="nav1">About us</a></li>
+        <li><a href="#how-it-works" data-i18n="nav2">How it works</a></li>
+        <li><a href="#membership" data-i18n="nav3">Membership</a></li>
+        <li><a href="#merch" data-i18n="nav4">Merch</a></li>
+        <li><a href="#faq" data-i18n="nav5">Questions</a></li>
+        </ul>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+        <button type="button" data-lang="nl" lang="nl" aria-pressed="false">Nederlands</button>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
 </body>
 </html>
