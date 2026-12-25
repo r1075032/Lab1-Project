@@ -6,7 +6,7 @@ Schoolproject van Pixel & Code, groep 4, voor Lab 1. De eerste iteratie is groep
 
 ![Startscherm van Fumble website](docs/desktop.webp)
 
-- **Live:** https://r1075032.github.io/Lab1-Project/
+- **Live:** https://lukasgys.github.io/Lab1-Project/
 - **Eerste ontwerp in Figma:** [origineel bestand](https://www.figma.com/design/tZHOvfjIgcZ403XBFrPdis)
 - **Wireframes en nieuwe iteratie:** [Figma-pagina](https://www.figma.com/design/humpluMSmWidmJHkqiQh7j?node-id=5-85)
 - **Presentatie:** [Figma Slides](https://www.figma.com/slides/pGMprpRCAy1x8rZMBgTjD9)
@@ -29,4 +29,4 @@ Open `index.html` in een browser. Er is geen installatie nodig.
 - De tekst bij de merchandise zit niet meer klem naast de foto's.
 - De knoppen naar de App Store en Google Play zijn weg, want die app bestaat niet.
 
-De vorige versie staat onder de tag [`v1-origineel`](https://github.com/r1075032/Lab1-Project/tree/v1-origineel).
+De vorige versie staat onder de tag [`v1-origineel`](https://github.com/lukasgys/Lab1-Project/tree/v1-origineel).
